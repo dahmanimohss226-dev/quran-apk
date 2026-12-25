@@ -377,7 +377,7 @@ class _ReadingScreenState extends State<ReadingScreen>
 
   double _pageFontSize(List<PageLine> lines, double maxWidth, double maxHeight) {
     if (lines.isEmpty) return 12;
-    final lineHeight = 1.5;
+    const lineHeight = 1.5;
     final scaler = OriginalTextScalerScope.maybeOf(context) ??
         MediaQuery.textScalerOf(context);
     var size =
