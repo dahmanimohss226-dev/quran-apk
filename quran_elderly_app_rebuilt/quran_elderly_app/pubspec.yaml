@@ -1,0 +1,46 @@
+name: quran_elderly_app
+description: تطبيق القرآن لكبار السن - يعمل دون إنترنت مع روايات متعددة وخط كبير.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.13.0 <4.0.0'
+  flutter: '>=3.47.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  material_ui: ^1.0.0
+  sqflite: ^2.3.3
+  path: ^1.9.0
+  path_provider: ^2.1.4
+  shared_preferences: ^2.3.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/quran.db
+    - assets/report.json
+    - assets/fonts/
+
+  fonts:
+    - family: KFGQPC Warsh
+      fonts:
+        - asset: assets/fonts/warsh.otf
+    - family: KFGQPC Qaloon
+      fonts:
+        - asset: assets/fonts/qalun.otf
+    - family: KFGQPC Shouba
+      fonts:
+        - asset: assets/fonts/shuba.otf
+    - family: KFGQPC Bazzi
+      fonts:
+        - asset: assets/fonts/bazzi.otf
+    - family: KFGQPC Soosi
+      fonts:
+        - asset: assets/fonts/susi.otf
