@@ -10,6 +10,9 @@ on:
 jobs:
   build-apk:
     runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: quran_elderly_app_rebuilt/quran_elderly_app
     steps:
       - uses: actions/checkout@v4
 
@@ -39,4 +42,4 @@ jobs:
       - uses: actions/upload-artifact@v4
         with:
           name: quran-elderly-app-release-apk
-          path: build/app/outputs/flutter-apk/app-release.apk
+          path: quran_elderly_app_rebuilt/quran_elderly_app/build/app/outputs/flutter-apk/app-release.apk
