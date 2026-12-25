@@ -239,7 +239,7 @@ class SettingsScreen extends StatelessWidget {
                       style: TextStyle(
                         fontSize: 17,
                         color: selected
-                            ? p.onPrimary.withOpacity(0.92)
+                            ? p.onPrimary.withValues(alpha: 0.92)
                             : p.secondaryText,
                       ),
                     ),

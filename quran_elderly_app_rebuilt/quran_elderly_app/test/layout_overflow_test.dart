@@ -57,7 +57,7 @@ Widget _smallScreenApp(Widget home) => MaterialApp(
       builder: (context, child) {
         final media = MediaQuery.of(context).copyWith(
           size: const Size(360, 800),
-          textScaler: TextScaler.linear(2),
+          textScaler: const TextScaler.linear(2),
         );
         return OriginalTextScalerScope(
           textScaler: media.textScaler,

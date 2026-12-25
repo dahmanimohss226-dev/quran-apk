@@ -1,11 +1,12 @@
+import 'package:flutter/rendering.dart' show RenderParagraph;
 import 'package:material_ui/material_ui.dart';
 
 import '../models/quran_models.dart';
 import '../services/progress_store.dart';
-import 'reader_content.dart';
 import '../theme/app_theme.dart';
 import '../widgets/missing_font_notice.dart';
 import '../widgets/original_text_scaler_scope.dart';
+import 'reader_content.dart';
 
 class ReadingScreen extends StatefulWidget {
   const ReadingScreen({
@@ -539,7 +540,9 @@ class _ReadingScreenState extends State<ReadingScreen>
     required VoidCallback? onTap,
   }) {
     final p = widget.palette;
-    final color = onTap == null ? p.secondaryText.withOpacity(0.45) : p.text;
+    final color = onTap == null
+        ? p.secondaryText.withValues(alpha: 0.45)
+        : p.text;
     return Expanded(
       child: SizedBox(
         height: 64,
@@ -653,7 +656,9 @@ class _ReadingScreenState extends State<ReadingScreen>
           child: Container(
             decoration: BoxDecoration(
               color: p.surface,
-              border: Border(top: BorderSide(color: p.border.withOpacity(0.55))),
+              border: Border(
+                top: BorderSide(color: p.border.withValues(alpha: 0.55)),
+              ),
             ),
             child: Row(
               children: [
