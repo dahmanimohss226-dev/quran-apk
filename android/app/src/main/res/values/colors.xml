@@ -1,0 +1,5 @@
+<resources>
+    <color name="launch_background">#FBF7EE</color>
+    <color name="launcher_background">#1B4332</color>
+    <color name="launcher_foreground">#FBF7EE</color>
+</resources>

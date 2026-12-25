@@ -1,0 +1,42 @@
+{
+ "hafs": {
+  "surahs": 114,
+  "verses": 6236,
+  "pages": 0,
+  "problems": [
+   "MISSING NUMBER in source file: surah 15 ayah 99"
+  ]
+ },
+ "shuba": {
+  "surahs": 114,
+  "verses": 6236,
+  "pages": 604,
+  "problems": []
+ },
+ "qalun": {
+  "surahs": 114,
+  "verses": 6214,
+  "pages": 604,
+  "problems": []
+ },
+ "warsh": {
+  "surahs": 114,
+  "verses": 6214,
+  "pages": 604,
+  "problems": []
+ },
+ "bazzi": {
+  "surahs": 114,
+  "verses": 6221,
+  "pages": 604,
+  "problems": [
+   "surah 72: verse 22 -> 22 (page 573)"
+  ]
+ },
+ "susi": {
+  "surahs": 114,
+  "verses": 6218,
+  "pages": 604,
+  "problems": []
+ }
+}
